@@ -1,0 +1,10 @@
+build/
+dist/
+Output/
+*.spec
+__pycache__/
+*.pyc
+config.json
+historique.json
+erreur.log
+.env
